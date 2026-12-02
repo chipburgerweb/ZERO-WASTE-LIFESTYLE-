@@ -1,0 +1,6 @@
+{
+  "name": "EcoLangkah — Zero Waste & Edukasi Sustainability",
+  "description": "Kampanye gaya hidup minim sampah, panduan 5R Zero Waste, inspirasi upcycling barang bekas rumah tangga, kalkulator jejak plastik, dan konsultasi AI EcoBot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
