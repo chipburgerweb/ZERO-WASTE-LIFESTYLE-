@@ -30,7 +30,7 @@ export function HeroSection({ onOpenChat }: HeroSectionProps) {
             <p className="mt-5 max-w-lg text-base leading-relaxed text-[#4A5D52] sm:text-[1.0625rem]">
               Hidup minim sampah tidak harus dimulai dari perubahan drastis. Pelajari
               panduan praktis 5R, ubah barang bekas rumah tangga menjadi benda fungsional,
-              dan hitung dampak nyata Anda setiap minggu bersama EcoLangkah.
+              dan konsultasikan langkah keberlanjutan Anda bersama EcoLangkah.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3.5">

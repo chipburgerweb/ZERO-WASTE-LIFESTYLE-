@@ -9,7 +9,6 @@ const NAV_LINKS = [
   { label: 'Beranda', href: '#beranda' },
   { label: 'Misi Zero Waste', href: '#misi' },
   { label: 'Ide Upcycling', href: '#upcycling' },
-  { label: 'Kalkulator Sampah', href: '#kalkulator' },
   { label: 'Tanya AI', href: '#konsultasi' },
 ];
 

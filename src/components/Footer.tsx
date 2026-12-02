@@ -60,11 +60,6 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#kalkulator" className="transition-colors hover:text-[#2E5A44]">
-                  Kalkulator Sampah
-                </a>
-              </li>
-              <li>
                 <a href="#konsultasi" className="transition-colors hover:text-[#2E5A44]">
                   Tanya AI
                 </a>

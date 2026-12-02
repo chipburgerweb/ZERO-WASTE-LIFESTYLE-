@@ -10,7 +10,6 @@ import { FiveRSection } from './components/FiveRSection';
 import { Footer } from './components/Footer';
 import { HeroSection } from './components/HeroSection';
 import { Navbar } from './components/Navbar';
-import { PlasticCalculator } from './components/PlasticCalculator';
 import { UpcyclingGallery } from './components/UpcyclingGallery';
 
 export default function App() {
@@ -36,7 +35,6 @@ export default function App() {
         <HeroSection onOpenChat={handleOpenChat} />
         <FiveRSection onOpenChat={handleOpenChat} />
         <UpcyclingGallery onOpenChat={handleOpenChat} />
-        <PlasticCalculator onOpenChat={handleOpenChat} />
         <ConsultationSection onOpenChat={handleOpenChat} />
       </main>
 
